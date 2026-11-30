@@ -102,6 +102,11 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+
+  @media (prefers-color-scheme: dark) {
+    background-color: #000000;
+    color: #ffffff;
+  }
 }
 
 /* Accessibility Skip Link */
