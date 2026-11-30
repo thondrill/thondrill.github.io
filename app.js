@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 7. Writing Category Filter (writing.html)
   // -------------------------------------------------------------------------
   const filterButtons = document.querySelectorAll('.filter-btn');
-  const writingEntries = document.querySelectorAll('.writing-entry[data-category]');
+  const writingEntries = document.querySelectorAll('.writing-entry[data-category], .blog-post-item[data-category], .research-pub-item[data-category]');
 
   if (filterButtons.length > 0 && writingEntries.length > 0) {
     filterButtons.forEach((btn) => {

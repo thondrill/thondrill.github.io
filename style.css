@@ -1824,6 +1824,12 @@ img {
   transform: scale(1.03);
 }
 
+.gallery-item.poster-item img {
+  object-fit: contain;
+  background: var(--bg-card);
+  padding: 0.35rem;
+}
+
 /* Theatrical Showcase Cards */
 .theatre-showcase-card {
   background: var(--bg-card);
@@ -2447,6 +2453,367 @@ img {
   border-top: 1px dashed var(--border-light);
   display: flex;
   justify-content: flex-end;
+}
+
+/* --------------------------------------------------------------------------
+   15.6 Blog & Editorial Styles (ironholds.org inspired)
+   -------------------------------------------------------------------------- */
+.blog-intro-lead {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 760px;
+}
+
+/* Post Archive Feed List (ironholds.org/archive post-list style) */
+.blog-post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.5rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-post-item {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1.15rem 0;
+  transition: background-color 0.15s ease;
+}
+
+.blog-post-item:first-child {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.blog-post-link {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  gap: 0.35rem;
+}
+
+.blog-post-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.blog-post-item-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  transition: color 0.15s ease;
+}
+
+.blog-post-link:hover .blog-post-item-title {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+.blog-post-date {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.blog-post-excerpt {
+  font-family: var(--font-sans);
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.blog-post-meta-line {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.blog-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--link-color);
+  background: var(--tag-bg);
+  border: 1px solid var(--tag-border);
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.blog-tag:hover {
+  background: var(--link-color);
+  color: #fff;
+}
+
+/* Individual Longform Blog Article Reader (ironholds.org hentry style) */
+.blog-article-reader {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 2.5rem 2.25rem;
+  margin: 2.5rem 0 3.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 640px) {
+  .blog-article-reader {
+    padding: 1.5rem 1.15rem;
+  }
+}
+
+.blog-article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.blog-article-tags li {
+  display: inline-block;
+}
+
+.blog-article-tags a {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--link-color);
+  text-decoration: none;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  transition: all 0.15s ease;
+}
+
+.blog-article-tags a:hover {
+  background: var(--link-color);
+  color: #fff;
+  border-color: var(--link-color);
+}
+
+.blog-article-main-title {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+  margin-bottom: 0.85rem;
+  letter-spacing: -0.015em;
+}
+
+.blog-article-meta-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border-light);
+  flex-wrap: wrap;
+}
+
+.blog-article-meta-bar .author-name {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-family: var(--font-sans);
+}
+
+.blog-article-body {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.85;
+  color: var(--text-primary);
+}
+
+.blog-article-body p {
+  margin-bottom: 1.45rem;
+}
+
+.blog-article-body strong {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.blog-intro-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--border-accent);
+  padding: 1.1rem 1.4rem;
+  margin-bottom: 1.85rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.blog-article-body h3 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin: 2.25rem 0 0.85rem 0;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.blog-article-body h4 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+  margin: 1.75rem 0 0.65rem 0;
+}
+
+.blog-pullquote {
+  margin: 2rem 0;
+  padding: 1.25rem 1.75rem;
+  background: var(--bg-subtle);
+  border-left: 4px solid var(--link-color);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.12rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.blog-pullquote cite {
+  display: block;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.65rem;
+}
+
+/* Research listing sections (ironholds.org/research style) */
+.research-section-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 2.75rem 0 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.research-pub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.research-pub-item {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.research-pub-item:last-child {
+  border-bottom: none;
+}
+
+.research-citation {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.research-citation .paper-link-title {
+  font-weight: 600;
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+.research-citation .paper-link-title:hover {
+  color: var(--text-primary);
+}
+
+.research-citation .venue-title {
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.research-pub-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 0.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+/* Schedule / Work Timeline Tables */
+.schedule-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-subtle);
+  margin: 1.5rem 0 2rem;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.schedule-table th {
+  background: var(--bg-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.schedule-table tr:last-child td {
+  border-bottom: none;
+}
+
+.schedule-table tr:hover td {
+  background: var(--bg-subtle);
+}
+
+.schedule-table .timeline-col {
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  width: 24%;
 }
 
 /* --------------------------------------------------------------------------

@@ -92,157 +92,320 @@
     <!-- Page Header -->
     <header class="project-header">
       <div class="project-eyebrow">
-        <span>Publications, Notes &amp; Essays</span>
+        <span>Blog, Essays &amp; Research</span>
         <span class="meta-separator">·</span>
         <span>Thendral Prabu</span>
       </div>
-      <h1 class="project-main-title">Selected Writing</h1>
-      <p class="project-lead">
-        Papers, essays, and notes on human-computer interaction, accessibility, trans informatics, and spatial design.
+      <h1 class="project-main-title">Writing &amp; Dispatches</h1>
+      <p class="blog-intro-lead">
+        Essays, research manuscripts, and notes on human-computer interaction, accessibility, and trans informatics.
       </p>
     </header>
 
     <!-- Category Filter Bar -->
     <div class="writing-filter-bar" role="toolbar" aria-label="Filter writing categories">
-      <button type="button" class="filter-btn active" data-filter="all">All</button>
-      <button type="button" class="filter-btn" data-filter="research">Papers &amp; Notes</button>
-      <button type="button" class="filter-btn" data-filter="essay">Essays</button>
+      <button type="button" class="filter-btn active" data-filter="all">All Entries</button>
+      <button type="button" class="filter-btn" data-filter="essay">Essays &amp; Critique</button>
+      <button type="button" class="filter-btn" data-filter="research">Papers &amp; Manuscripts</button>
+      <button type="button" class="filter-btn" data-filter="thesis">Theses &amp; Notes</button>
     </div>
 
-    <!-- Writing Articles List -->
-    <div class="writing-list">
+    <!-- BLOG ARCHIVE FEED (ironholds.org/archive post-list style) -->
+    <section class="blog-archive-section" aria-label="Chronological Archive">
+      <h2 class="research-section-title" style="margin-top: 1rem;">Recent Dispatches &amp; Post Archive</h2>
+      <ul class="blog-post-list">
 
-      <!-- ITEM 1: TRANSMASC SEX ED TOOL -->
-      <article class="writing-entry" id="transmasc-sex-ed" data-category="research">
-        <div class="writing-meta">
-          <span class="writing-badge badge-research">Research Manuscript</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-venue">DePaul &amp; Indiana University</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-year">In Progress</span>
-        </div>
+        <!-- Feed Item: Met Museum Fellowship Proposal -->
+        <li class="blog-post-item" data-category="research essay">
+          <a href="#met-fellowship-proposal" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">Research Proposal: Encoding Gender Variance in Museum Information
+                Systems</span>
+              <span class="blog-post-date"><time datetime="2026-11">November 2026</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              A research proposal to examine if and how assumptions around gender exist within museum classification
+              structures, using the Met as the ground for the study.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#museum-informatics</span>
+              <span class="blog-tag">#critical-classification</span>
+              <span class="blog-tag">#trans-studies</span>
+              <span class="blog-tag">#south-asia</span>
+              <span class="blog-tag">#speculative-design</span>
+            </div>
+          </a>
+        </li>
 
-        <h2 class="writing-title">
-          <a href="#transmasc-sex-ed">Toward the Design of a Transmasc Sex Ed Tool</a>
+        <!-- Feed Item 1: Design Creates Disability Essay -->
+        <li class="blog-post-item" data-category="essay">
+          <a href="#design-disability-essay" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">Literature Review: How Design Creates Disability</span>
+              <span class="blog-post-date"><time datetime="2025-11-15">November 15, 2025</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              Examining how "empathy" masquerades as accessibility in design and exploring how social, technical, and
+              spatial choices construct disability.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#accessibility</span>
+              <span class="blog-tag">#disability-studies</span>
+              <span class="blog-tag">#crip-technoscience</span>
+              <span class="blog-tag">#spatial-design</span>
+            </div>
+          </a>
+        </li>
+
+        <!-- Feed Item 2: Transmasc Sex Ed Tool -->
+        <li class="blog-post-item" data-category="research">
+          <a href="#transmasc-sex-ed" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">Toward the Design of a Transmasc Sex Ed Tool</span>
+              <span class="blog-post-date"><time datetime="2025">2025 · In Progress</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              An Asynchronous Remote Community (ARC) study exploring peer health education and participatory design
+              preferences.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#trans-informatics</span>
+              <span class="blog-tag">#participatory-design</span>
+              <span class="blog-tag">#lgbtq-health</span>
+            </div>
+          </a>
+        </li>
+
+        <!--
+        <li class="blog-post-item" data-category="research">
+          <a href="#bci-art-therapy" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">Participatory BCI for Creative Expression: Calibrating Motor Imagery
+                Thresholds</span>
+              <span class="blog-post-date"><time datetime="2025">2025</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              Interaction protocols mitigating cognitive fatigue during EEG motor imagery calibration for an assistive
+              robotic arm.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#bci</span>
+              <span class="blog-tag">#assistive-tech</span>
+              <span class="blog-tag">#robotics</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="blog-post-item" data-category="thesis">
+          <a href="#vr-haptics-thesis" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">Non-Visual Spatial Memory Formation in Virtual Reality</span>
+              <span class="blog-post-date"><time datetime="2022">2022</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              Developing an accessible VR simulator with Arduino-driven vibrotactile distance feedback for cognitive
+              mapping.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#vr</span>
+              <span class="blog-tag">#haptics</span>
+              <span class="blog-tag">#spatial-memory</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="blog-post-item" data-category="research">
+          <a href="#placeholder-paper" class="blog-post-link">
+            <div class="blog-post-header-row">
+              <span class="blog-post-item-title">[Upcoming Working Manuscript on Spatial Politics &amp; Physical
+                Computing]</span>
+              <span class="blog-post-date"><time datetime="2026">2026</time></span>
+            </div>
+            <span class="blog-post-excerpt">
+              Forthcoming investigation into sensory affordances, rest-positive computing, and architectural interfaces.
+            </span>
+            <div class="blog-post-meta-line">
+              <span class="blog-tag">#hci</span>
+              <span class="blog-tag">#working-paper</span>
+            </div>
+          </a>
+        </li>
+        -->
+
+      </ul>
+    </section>
+
+    <!-- RESEARCH PROPOSAL: MET MUSEUM -->
+    <article class="blog-article-reader writing-entry" id="met-fellowship-proposal" data-category="research essay">
+      <header class="blog-article-header">
+        <ul class="blog-article-tags">
+          <li><a href="#met-fellowship-proposal">#critical-classification</a></li>
+          <li><a href="#met-fellowship-proposal">#museum-informatics</a></li>
+          <li><a href="#met-fellowship-proposal">#trans-studies</a></li>
+          <li><a href="#met-fellowship-proposal">#south-asian-art</a></li>
+          <li><a href="#met-fellowship-proposal">#speculative-design</a></li>
+        </ul>
+
+        <h2 class="blog-article-main-title">Research Proposal: Encoding Gender Variance in Museum Information Systems
         </h2>
 
-        <p class="writing-authors">
-          Jacob Boss, Mel Monier, <strong>Thendral Prabu</strong> (Advisor: Patrick Shih)
-        </p>
-
-        <p class="writing-abstract">
-          This project builds on survey findings from 52 transmasculine participants about how they seek sexual
-          education. Participants reported low trust in school curricula and medical practitioners and relied on peers,
-          romantic partners, and online media instead. Few technologies currently provide sexual education that reflects
-          transmasculine bodies and experiences. Building on these findings, this follow-up study conducts an
-          Asynchronous Remote Community (ARC) with 20 transmasculine participants through Microsoft Teams to explore
-          their experiences, perspectives, and design preferences for a sexual education tool. The goal is to inform the
-          design of a platform that combines educational rigor with community perspectives.
-        </p>
-
-        <div class="writing-tags">
-          <span class="sub-tag">Participatory Design</span>
-          <span class="sub-tag">Trans Informatics</span>
-          <span class="sub-tag">LGBTQ+ Health</span>
-          <span class="sub-tag">Qualitative HCI</span>
-        </div>
-
-        <div class="writing-actions">
-          <a href="index.html#projects" class="paper-link">Project Details →</a>
-          <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-1"
+        <div class="blog-article-meta-bar">
+          <span class="author-name">By Thendral Prabu</span>
+          <span class="meta-separator">·</span>
+          <span class="entry-date"><time datetime="2026-11">November 2026</time></span>
+          <span class="meta-separator">·</span>
+          <span class="entry-venue">Fellowship Proposal · The Metropolitan Museum of Art &amp; DePaul University</span>
+          <span class="meta-separator">·</span>
+          <span class="reading-time">8 min read</span>
+          <span class="meta-separator">·</span>
+          <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-met"
             aria-expanded="false">BibTeX</button>
         </div>
 
-        <div class="bibtex-panel" id="bibtex-page-1">
-          <button type="button" class="btn-copy-citation">Copy</button>
-          <pre class="bibtex-code">@article{boss2025transmasc,
-  title   = {Toward the Design of a Transmasc Sex Ed Tool},
-  author  = {Boss, Jacob and Monier, Mel and Prabu, Thendral and Shih, Patrick},
-  year    = {2025}
+        <div class="bibtex-panel" id="bibtex-page-met">
+          <button type="button" class="btn-copy-citation">Copy Citation</button>
+          <pre class="bibtex-code">@misc{prabu2026metmuseum,
+  title   = {Encoding Gender Variance in Museum Information Systems: A Critical HCI and Speculative Design Analysis of the Met's South Asia Collection},
+  author  = {Prabu, Thendral},
+  year    = {2026},
+  note    = {Fellowship Research Proposal, The Metropolitan Museum of Art &amp; DePaul University}
 }</pre>
         </div>
-      </article>
+      </header>
 
-      <!-- ITEM 2: BCI ART THERAPY -->
-      <article class="writing-entry" id="bci-art-therapy" data-category="research">
-        <div class="writing-meta">
-          <span class="writing-badge badge-research">Research Note</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-venue">PUSH Studio · DePaul University</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-year">2025 – Present</span>
-        </div>
-
-        <h2 class="writing-title">
-          <a href="#bci-art-therapy">Participatory BCI for Creative Expression: Calibrating Motor Imagery Thresholds</a>
-        </h2>
-
-        <p class="writing-authors">
-          <strong>Thendral Prabu</strong>, Muzammil Shaikh, Leanne Wagner
+      <div class="blog-article-body">
+        <p>
+          The Metropolitan Museum of Art holds a uniquely global collection with unrivalled depth in its Watson Library
+          holdings and South Asia collection specifically, where I plan to ground my project. The research culture,
+          South Asian curatorial expertise, and explicit commitment to diversity shape my decision to choose the Met as
+          the home for my project. As a human-computer interaction researcher completing my MS at DePaul University, the
+          child of Tamil and Telugu immigrants, and a transmasculine person myself, I bring the methodological tools and
+          lived positionality to approach this question with both critical distance and lived investment.
         </p>
 
-        <p class="writing-abstract">
-          Interaction protocols designed to reduce cognitive fatigue during EEG motor imagery calibration for
-          individuals with upper-limb differences controlling an assistive painting arm.
+        <p>
+          My current research designs systems that respond to bodies, including a brain-computer interface for making
+          art and a participatory chalk-drawing installation; this project asks how systems classify them. I bring four
+          years of critical theatre education through work as a set designer and theatre technician in my undergraduate
+          career that informs my spatial analysis of the gallery environment, in which I developed a dramaturgical
+          understanding of how objects and bodies influence a space. It is from this vantage point that I approach the
+          Met’s collection.
         </p>
 
-        <div class="writing-tags">
-          <span class="sub-tag">BCI</span>
-          <span class="sub-tag">Assistive Robotics</span>
-          <span class="sub-tag">Accessibility</span>
-        </div>
+        <p>
+          My preliminary review of the Met’s public collection records suggests that gender and sex are frequently
+          presented as binary, following the predominant Western understanding of gender, while culturally specific
+          forms of gender variance are less consistently expressed in searchable dimensions of the catalogue. My search
+          produced no results describing gender variance when searching for cultural terms like Pakistani <em>Khawaja
+            Serai</em>, Indian <em>hijra</em>, and Nepalese <em>Meti</em>, raising the broader question of how museum
+          classification and information systems affect what knowledge visitors gain of gender systems across cultures.
+        </p>
+        <p>
+          This question holds particular significance for collections representing societies with longstanding histories
+          of gender variance, such as cultures in South Asia with gender-variant identities with roots in religious and
+          social contexts that do not map neatly onto the Western conception of gender.
+        </p>
+        <p>
+          I approach this problem through the lens of human-computer interaction (HCI) and its critical studies on
+          classification. Os Keyes’ <em>The Misgendering Machine</em> approaches the issue of computational
+          classification systems ill-suited to handle multiple gender systems that unwittingly perpetuate specific
+          understandings of gender by forcing transgender and gender non-conforming people into a pre-defined
+          understanding of gender and sex. I ask what happens when a similar process is applied to cultural objects and
+          their historical contexts, treating the information systems through which these artifacts pass as cultural
+          interfaces.
+        </p>
+        <p>
+          I anticipate three stages to my research during my fellowship:
+        </p>
+        <ol class="essay-references" style="padding-left: 1.5rem; list-style-type: decimal;">
+          <li>
+            <strong>Content Analysis of Metadata and Label Language:</strong> A systematic content analysis of metadata,
+            label language, and acquisition records in the current South Asia collection to understand what
+            understandings of gender, sex, and sexuality are encoded in the language, building on the framework
+            established by María Lugones’ <em>Heterosexualism and the Colonial / Modern Gender System</em>. Analysis
+            will reveal whether the archival data acknowledges dissonances between how cultures treat gender.
+          </li>
+          <li>
+            <strong>Spatial and Dramaturgical Analysis of Galleries:</strong> Applying this same analysis to the
+            designed spaces in the Met—environments carefully curated to shape human experiences and understandings—and
+            evaluating how they differ from the structures of explicitly queer exhibits, examining how assumptions
+            codified into artifact language translate into physical space.
+          </li>
+          <li>
+            <strong>Speculative Redesign:</strong> Using speculative design as an analytical lens through which to
+            identify the requirements of a possible redesign that appropriately represents culturally specific gender
+            variation. Dunne and Raby’s <em>Speculative Everything</em> provides the theoretical framework for this
+            stage, grounding the critical design approach within an established scholarly methodology.
+          </li>
+        </ol>
 
-        <div class="writing-actions">
-          <a href="bci-art.html" class="paper-link">View Project →</a>
-          <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-2"
-            aria-expanded="false">BibTeX</button>
-        </div>
+        <p>
+          This fellowship will connect archival research, spatial analysis, and critical design analysis to ask whether
+          an alternative approach to description could better represent culturally specific gender variance. I will
+          deliver:
+        </p>
+        <ul
+          style="padding-left: 1.5rem; margin-bottom: 1.5rem; line-height: 1.7; font-family: var(--font-serif); font-size: 1.05rem;">
+          <li><strong>(1) Collection Audit:</strong> An audit of how gender, sex, and sexuality are described in the
+            South Asia collection records and gallery labels;</li>
+          <li><strong>(2) Descriptive Recommendations:</strong> Recommendations for descriptive language and metadata
+            that accurately represent culturally specific gender variance;</li>
+          <li><strong>(3) Staff Presentation:</strong> A formal presentation to Met staff; and</li>
+          <li><strong>(4) Scholarly Paper &amp; Methods Guide:</strong> A scholarly paper and methods guide for
+            HCI-informed critical design in museum contexts.</li>
+        </ul>
+        <p>
+          This work will be the empirical foundation for my doctoral research at the intersection of trans studies,
+          disability, and human-computer interaction. A fellowship embedded in The Met’s Department of Asian Art, in
+          collaboration with Digital, would give me access to the records and staff this project depends on, and the
+          fellows’ programs with Met staff would ground my research in current museum practice.
+        </p>
 
-        <div class="bibtex-panel" id="bibtex-page-2">
-          <button type="button" class="btn-copy-citation">Copy</button>
-          <pre class="bibtex-code">@article{prabu2025bci,
-  title   = {Participatory BCI for Creative Expression},
-  author  = {Prabu, Thendral and Shaikh, Muzammil and Wagner, Leanne},
-  year    = {2025}
-}</pre>
-        </div>
-      </article>
 
-      <!-- ITEM 3: Design and Disability -->
-      <article class="writing-entry" id="design-disability" data-category="essay">
-        <div class="writing-meta">
-          <span class="writing-badge badge-essay">Literature Review</span>
+        <h3>References</h3>
+        <ol class="essay-references">
+          <li>Anthony Dunne and Fiona Raby. 2013. <em>Speculative Everything: Design, Fiction, and Social Dreaming</em>.
+            The MIT Press.</li>
+          <li>Os Keyes. 2018. The Misgendering Machines: Trans/HCI Implications of Automatic Gender Recognition.
+            <em>Proc. ACM Hum.-Comput. Interact. (CSCW)</em>, 2, Article 88.
+          </li>
+          <li>María Lugones. 2007. Heterosexualism and the Colonial / Modern Gender System. <em>Hypatia</em>, 22(1),
+            186–209.</li>
+          <li>Geoffrey C. Bowker and Susan Leigh Star. 1999. <em>Sorting Things Out: Classification and Its
+              Consequences</em>. The MIT Press.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- FEATURED ESSAY BLOG READER (ironholds.org individual post style) -->
+    <article class="blog-article-reader writing-entry" id="design-disability-essay" data-category="essay">
+      <header class="blog-article-header">
+        <ul class="blog-article-tags">
+          <li><a href="#design-disability-essay">#accessibility</a></li>
+          <li><a href="#design-disability-essay">#disability-studies</a></li>
+          <li><a href="#design-disability-essay">#crip-technoscience</a></li>
+          <li><a href="#design-disability-essay">#spatial-design</a></li>
+          <li><a href="#design-disability-essay">#neurodiversity</a></li>
+          <li><a href="#design-disability-essay">#hci-theory</a></li>
+        </ul>
+
+        <h2 class="blog-article-main-title">Literature Review: How Design Creates Disability</h2>
+
+        <div class="blog-article-meta-bar">
+          <span class="author-name">By Thendral Prabu</span>
           <span class="meta-separator">·</span>
-          <span class="writing-venue">DePaul University · HCI 450: Foundations of HCI</span>
+          <span class="entry-date"><time datetime="2025-11-15">November 15, 2025</time></span>
           <span class="meta-separator">·</span>
-          <span class="writing-year">November 15, 2025</span>
-        </div>
-
-        <h2 class="writing-title">
-          <a href="#design-disability">Literature Review: How Design Creates Disability</a>
-        </h2>
-
-        <p class="writing-authors">
-          <strong>Thendral Prabu</strong>
-        </p>
-
-        <p class="writing-abstract">
-          Examining how "empathy" masquerades as accessibility in design
-        </p>
-
-        <div class="writing-tags">
-          <span class="sub-tag">UX Design Theory</span>
-          <span class="sub-tag">Accessibility</span>
-          <span class="sub-tag">Disability</span>
-        </div>
-
-        <div class="writing-actions">
+          <span class="entry-venue">DePaul University · HCI 450: Foundations of HCI</span>
+          <span class="meta-separator">·</span>
+          <span class="reading-time">12 min read</span>
+          <span class="meta-separator">·</span>
           <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-3"
             aria-expanded="false">BibTeX</button>
         </div>
 
         <div class="bibtex-panel" id="bibtex-page-3">
-          <button type="button" class="btn-copy-citation">Copy</button>
+          <button type="button" class="btn-copy-citation">Copy Citation</button>
           <pre class="bibtex-code">@article{prabu2025howdesigncreatesdisability,
   title   = {How Design Creates Disability},
   author  = {Prabu, Thendral},
@@ -250,280 +413,356 @@
   year    = {2025}
 }</pre>
         </div>
+      </header>
 
-        <div class="essay-content-block">
-          <h4>Abstract</h4>
-          <p>
-            Drawing on research from the fields of human-centered design, disability studies, computer-supported
-            cooperative work, and organizational policy, this literature review explores how social, political,
-            technical and spatial design choices echo in the modern understanding of disability, a construct that others
-            people that fail to fit in universal design’s persona of the ideal average. Environments built for an
-            imagined average marginalize people with chronic illness, neurodivergence, and age-related conditions which
-            further shapes how disability is constructed and experienced through the lens of design. Universities,
-            rooted in historically exclusionary structures, impose rigid curricula and inflexible technologies that
-            neurodivergent students must navigate through student-driven interventions, and corporate workplaces
-            reinforce ableist norms by forcing the continuous productivity at the benefit of profit over person,
-            expectations that minimize the needs of people with invisible conditions and provide exacting conditions
-            designed for managerial supervision that promote sensory and physical strain. Critical literature foregoes
-            these assumptions in favor of person-first designs that encourage consideration of the unpredictability of
-            the human body and the diversity of the sensory experience by building in flexibility in organizational
-            policy and urban design. Literature calls for adaptive, co-designed systems that prioritize rest instead of
-            attacking disabled bodies and condemns the performative practice of empathy that design espouses.
-          </p>
+      <h3>Abstract</h3>
+      <p>
+        Drawing on research from the fields of human-centered design, disability studies, computer-supported
+        cooperative work, and organizational policy, this literature review explores how social, political,
+        technical and spatial design choices echo in the modern understanding of disability, a construct that others
+        people that fail to fit in universal design’s persona of the ideal average. Environments built for an
+        imagined average marginalize people with chronic illness, neurodivergence, and age-related conditions which
+        further shapes how disability is constructed and experienced through the lens of design. Universities,
+        rooted in historically exclusionary structures, impose rigid curricula and inflexible technologies that
+        neurodivergent students must navigate through student-driven interventions, and corporate workplaces
+        reinforce ableist norms by forcing continuous productivity at the benefit of profit over person,
+        expectations that minimize the needs of people with invisible conditions and provide exacting conditions
+        designed for managerial supervision that promote sensory and physical strain. Critical literature foregoes
+        these assumptions in favor of person-first designs that encourage consideration of the unpredictability of
+        the human body and the diversity of the sensory experience by building in flexibility in organizational
+        policy and urban design. Literature calls for adaptive, co-designed systems that prioritize rest instead of
+        attacking disabled bodies and condemns the performative practice of empathy that design espouses.
+      </p><br>
 
-          <h4>Introduction: Universal Design as a Perpetuator of Able-Bodied Assumptions</h4>
-          <p>
-            Across the fields of human-centered design, architecture, and product design, universal design has been
-            offered as the panacea to exclusion. However, universal design’s crutch of the "average" body creates a
-            contrived persona without cognitive or bodily differences, excluding large groups of people in favor of ease
-            over rigor in design practices. When designers rely on the imagined average of abilities and backgrounds,
-            they smooth out the rich tapestry of human experience that the field has the potential to represent,
-            prioritizing instead personal choice and inevitably reinforcing political, social, and urban norms that
-            presume a baseline of cognitive and physical ability. Chronic illness, a purely medical phenomenon by
-            definition, becomes disability when the norm becomes that of a fabricated average, and the true diversity of
-            human experience is lost to a poorly conceived heuristic.
-          </p>
+      <h3>Introduction: Universal Design as a Perpetuator of Able-Bodied Assumptions</h3>
+      <p>
+        Across the fields of human-centered design, architecture, and product design, universal design has been
+        offered as the panacea to exclusion. However, universal design’s crutch of the "average" body creates a
+        contrived persona without cognitive or bodily differences, excluding large groups of people in favor of ease
+        over rigor in design practices. When designers rely on the imagined average of abilities and backgrounds,
+        they smooth out the rich tapestry of human experience that the field has the potential to represent,
+        prioritizing instead personal choice and inevitably reinforcing political, social, and urban norms that
+        presume a baseline of cognitive and physical ability. Chronic illness, a purely medical phenomenon by
+        definition, becomes disability when the norm becomes that of a fabricated average, and the true diversity of
+        human experience is lost to a poorly conceived heuristic.
+      </p><br>
 
-          <h4>Literature Review: Environmental Design of Public Spaces</h4>
-          <p>
-            Environmental design of public spaces—parks, workplaces, schools, museums—exposes the invisible ableism of
-            design, the layouts and affordances belying what bodies they were modeled for. The rest and recovery for the
-            average are not the same as that required by those that are differently abled, as Janicki et al. (2025)
-            poses infrastructure as an exclusionary force by purposefully avoiding quiet spaces in these shared spaces.
-            These same systemic assumptions that drive urban design are repeated in research, policy, and technology, as
-            places of work and education assume that the persona they cater to is between the ages of 25 and 50,
-            creating a dearth of scholarly material in the aging population (Fässberg et al., 2015). The functional
-            limitations of design create the most effect in its most understudied population, a group that is also its
-            most vulnerable in health and mental illness concerns: people over the age of 60.
-          </p>
-          <p>
-            Designers too often pluck from their own lived experiences, reiterating what is known in literature and
-            deepening the divide between the most marginalized populations. They fail to consider non-designers, a
-            decision that has rippling effects into what data is readily available, who design caters for, and how
-            design shapes the world.
-          </p>
+      <h3>Environmental Design of Public Spaces</h3>
+      <p>
+        Environmental design of public spaces—parks, workplaces, schools, museums—exposes the invisible ableism of
+        design, the layouts and affordances belying what bodies they were modeled for. The rest and recovery for the
+        average are not the same as that required by those that are differently abled, as Janicki et al. (2025)
+        poses infrastructure as an exclusionary force by purposefully avoiding quiet spaces in these shared spaces.
+        These same systemic assumptions that drive urban design are repeated in research, policy, and technology, as
+        places of work and education assume that the persona they cater to is between the ages of 25 and 50,
+        creating a dearth of scholarly material in the aging population (Fässberg et al., 2015). The functional
+        limitations of design create the most effect in its most understudied population, a group that is also its
+        most vulnerable in health and mental illness concerns: people over the age of 60.
+      </p>
+      <p>
+        Designers too often pluck from their own lived experiences, reiterating what is known in literature and
+        deepening the divide between the most marginalized populations. They fail to consider non-designers, a
+        decision that has rippling effects into what data is readily available, who design caters for, and how
+        design shapes the world.
+      </p><br>
 
-          <h4>How Existing Systems Perpetuate Disability</h4>
-          <p>
-            Exclusion in design begins in institutionalized systems: corporations and universities. These same
-            institutions are the ones producing flawed design thinking perpetuating false understandings of empathy
-            around disabilities and creating technology that serves the general population, creating a degree of
-            separation in those who need "assistive" technology, a term rooted in "ableist rhetoric that implies a
-            distinct category of tools designed exclusively for people with 'impairments' to better function in 'normal'
-            society" (Janicki et al., 2025).
-          </p>
-          <p>
-            Empathy-driven design perpetuates misunderstandings surrounding disability rather than gathering firsthand
-            primary data. True empathy, as defined by Bennett and Rosner, is "co-feeling" and co-designing with the
-            group you are designing for instead of designing based off perceptions of a disability, in which designers
-            plunge their hands into ice to simulate arthritis or spend the day in a wheelchair to deign to understand
-            mobility issues. These half-measures of understanding disability fail to recreate the complexities of a real
-            person’s life and "do little to reveal nuances of different contexts, experiences over time, and the myriad
-            factors that impact disability including greater cultural, institutional, and social influences," distilling
-            the disabled experience into a commodity to capitalize on the insights (Bennett and Rosner, 2019). The act
-            of recreating a disability not only "fails to account for the diverse coping mechanisms and innovative
-            techniques persons with disabilities develop in long-term situations," but also centers the designer’s
-            short-lived experience rather than that of the person being designed for (Abreu, 2018).
-          </p>
+      <h3>How Existing Systems Perpetuate Disability</h3>
+      <p>
+        Exclusion in design begins in institutionalized systems: corporations and universities. These same
+        institutions are the ones producing flawed design thinking perpetuating false understandings of empathy
+        around disabilities and creating technology that serves the general population, creating a degree of
+        separation in those who need "assistive" technology, a term rooted in "ableist rhetoric that implies a
+        distinct category of tools designed exclusively for people with 'impairments' to better function in 'normal'
+        society" (Janicki et al., 2025).
+      </p>
+      <p>
+        Empathy-driven design perpetuates misunderstandings surrounding disability rather than gathering firsthand
+        primary data. True empathy, as defined by Bennett and Rosner, is "co-feeling" and co-designing with the
+        group you are designing for instead of designing based off perceptions of a disability, in which designers
+        plunge their hands into ice to simulate arthritis or spend the day in a wheelchair to deign to understand
+        mobility issues. These half-measures of understanding disability fail to recreate the complexities of a real
+        person’s life and "do little to reveal nuances of different contexts, experiences over time, and the myriad
+        factors that impact disability including greater cultural, institutional, and social influences," distilling
+        the disabled experience into a commodity to capitalize on the insights (Bennett and Rosner, 2019). The act
+        of recreating a disability not only "fails to account for the diverse coping mechanisms and innovative
+        techniques persons with disabilities develop in long-term situations," but also centers the designer’s
+        short-lived experience rather than that of the person being designed for (Abreu, 2018).
+      </p>
 
-          <div class="essay-callout">
-            "True empathy, as defined by Bennett and Rosner, is 'co-feeling' and co-designing with the group you are
-            designing for instead of designing based off perceptions of a disability... The act of recreating a
-            disability centers the designer’s short-lived experience rather than that of the person being designed for."
+      <p>
+        Empathy "upholds the workings of colonialism and oppression," furthered by institutional policies upheld by
+        universities and corporations, bodies traditionally understood to prop up wealthy, able-bodied men over
+        marginalized populations (Bennett and Rosner, 2019). In universities specifically, neurodiverse students
+        bear the weight of "access labor—the practices of negotiating and seeking equitable access to organizational
+        services, technologies, and resources"—limited further by issues of siloed knowledge, limitations of
+        assistive technology, and social barriers; expert knowledge on how to cater to students with disabilities
+        remains within the disability services department and is not disseminated to other university professionals,
+        and students with invisible disabilities or those without formal diagnoses face stigma and dismissal due to
+        the categorization of their differences as "special needs" (Borsotti et al., 2024). The rigidity of these
+        systems and the standardized approach to education forces students to mold to exacting measures, leading
+        students to respond by implementing "micro-interventions" as focused measures to succeed. Student-designed
+        interventions highlight how organizational policy has failed them, demonstrating how technology serves as a
+        crucial tool to level the playing field when traditional learning systems are inadequate.
+      </p>
+      <p>
+        The same issues resurface later in the workspace, particularly in open-plan offices. The open office
+        presents a cheap solution to supporting collaboration and efficiency, serving only the corporate bottom
+        line. The bodily response to acute white noise—a byproduct of the lack of privacy in office settings—serves
+        to decrease motivation and increase perceived stress (Evans and Johnson, 2000). People living with chronic
+        illnesses—migraines, fibromyalgia, Lyme disease—are especially sensitive to noise-related stressors and
+        prone to flareups from prolonged exposure, giving way to the illusion that people with chronic conditions
+        are liabilities in the workplace, forcing them to either conceal symptoms or disclose them at the risk of
+        appearing incompetent. Ganesh and Lazar (2021) emphasize the need for a flexible workplace that allows for
+        rest over mere tool-based accommodations, as fostering a rest-positive space encourages all people
+        regardless of disability status to maximize their potential away from the punishing capitalist expectation
+        of continuous output over wellness.
+      </p><br>
+
+      <h3>Spatial Design and Productivity</h3>
+      <p>
+        Shared spaces of work and education hold the clearest examples of how the social dichotomy of able and
+        disabled is perpetuated in architectural design. The modern office prioritizes harsh, colorless rows that
+        allow for managerial oversight, aesthetic minimalism, and corporate efficiency at the cost of human comfort
+        and health. Corporate policy demands unmoving attention from the human brain for eight hours—despite
+        research indicating capacity for only three to five hours of deep focus—and a body that demands movement at
+        least every thirty minutes to avoid sedentary-related illnesses.
+      </p>
+      <p>
+        Reconceptualizing rest as a crucial part of the day decenters the able-bodied narrative in organizational
+        policy and supports people with chronic illnesses who require low-stimulus restorative spaces,
+        destigmatizing fatigue by providing equal access to counteract unpredictable flareups. Reducing artificial
+        scents, increasing access to natural light, controlling acoustic pollution, and building designated quiet
+        zones in workspaces not only benefits those with chronic illnesses, but also people with cognitive
+        differences such as autism and ADHD, ensuring spatial design supports natural variability rather than
+        punishing difference (Dobstaff, 2024). Building places of reprieve in spatial design offsets the social
+        burden placed on people with disabilities, avoiding the constant justification many face simply to fulfill
+        basic physiological needs.
+      </p>
+
+      <h3>Conclusion: Implications of Design as a Driving Force for Disability in HCI</h3>
+      <p>
+        By acknowledging the social and environmental factors that constitute disability, designers can dismantle
+        reductive understandings that bleed into misguided attempts at empathy. Chronic illness and mental
+        differences become disability when repeatedly ignored by design through technology, methodology, and policy
+        that determine the narrow abstraction of a "normal" human.
+      </p>
+      <p>
+        Abolishing the ill-fated persona that drives universal design shapes an equitable design ecosystem in which
+        cognitive and bodily function do not dictate prerequisite user status, reducing harm perpetuated by
+        inadequate datasets and deficit-based views of disability. Disability arises when systems fail to meet
+        people where they are (Rioux and Daly, 2010). As designers, the goal is to eliminate disability by embracing
+        co-design, the first step in abolishing the rigid systems that determine the "other." Janicki et al. (2024)
+        observed the parallel between chronic illness and plant life in their machine-defying entropy, captured only
+        by rich, human-first research that HCI promises. Our goal is to shift away from the universal design
+        singularity and dismantle the narrative of the average person to better serve the individual, breaking away
+        from the rigid systems that yield disability.
+      </p><br>
+
+      <h3>References</h3>
+      <ol class="essay-references">
+        <li>Amelia Abreu. 2018. Why I won't "try on" disability to build empathy in the design process (and you
+          should think twice about it). <em>Prototypr</em>.</li>
+        <li>Cynthia L. Bennett and Daniela K. Rosner. 2019. The Promise of Empathy: Design, Disability, and Knowing
+          the "Other". In <em>Proc. CHI '19</em>, Paper 298, 1–13.</li>
+        <li>M. Dobstaff. 2024. Creating inclusive spaces by designing for neurodiversity. <em>Gensler</em>.</li>
+        <li>G. W. Evans and D. Johnson. 2000. Stress and open-office noise. <em>Journal of Applied Psychology</em>,
+          85(5), 779–783.</li>
+        <li>M. M. Fässberg, G. Cheung, S. S. Canetto, et al. 2015. A systematic review of physical illness,
+          functional disability, and suicidal behaviour among older adults. <em>Aging &amp; Mental Health</em>,
+          20(2), 166–194.</li>
+        <li>Kausalya Ganesh and Amanda Lazar. 2021. The Work of Workplace Disclosure: Invisible Chronic Conditions
+          and Opportunities for Design. <em>Proc. ACM Hum.-Comput. Interact. (CSCW1)</em>, Article 73.</li>
+        <li>M. Rioux and T. Daly. 2010. Constructing disability and illness. In <em>Staying Alive: Critical
+            Perspectives on Health, Illness, and Health Care</em>, 347–370.</li>
+        <li>Sylvia Janicki, Julio de Pereda Banda, Lisette A Romero, et al. 2025. Designing for Rest: Rethinking
+          Access for / from Chronic Illness. In <em>Proc. CHI EA '25</em>, Article 626.</li>
+        <li>Sylvia Janicki, Matt Ziegler, and Jennifer Mankoff. 2021. Navigating Illness, Finding Place: Enhancing
+          the Experience of Place for People Living with Chronic Illness. In <em>Proc. COMPASS '21</em>, 173–187.
+        </li>
+        <li>Sylvia Janicki, Nassim Parvin, and Noura Howell. 2024. Crip Reflections on Designing with Plants:
+          Intersecting Disability Theory, Chronic Illness, and More-than-Human Design. In <em>Proc. DIS '24</em>,
+          1044–1058.</li>
+        <li>Valeria Borsotti, Andrew Begel, and Pernille Bjørn. 2024. Neurodiversity and the Accessible University:
+          Exploring Organizational Barriers, Access Labor and Opportunities for Change. <em>Proc. ACM Hum.-Comput.
+            Interact. (CSCW1)</em>, Article 172.</li>
+      </ol>
+      </div>
+    </article>
+
+    <!-- RESEARCH PAPERS & PUBLICATIONS (ironholds.org/research style) -->
+    <section class="research-section" aria-label="Academic Publications and Manuscripts">
+      <h2 class="research-section-title">Academic Papers &amp; Working Manuscripts</h2>
+      <p
+        style="color: var(--text-secondary); margin-bottom: 1.5rem; font-family: var(--font-serif); font-size: 1.05rem;">
+        Selected manuscripts, conference submissions, and lab research notes in human-computer interaction and
+        accessibility.
+      </p>
+
+      <ul class="research-pub-list">
+
+        <!-- Research Item 0: Met Museum Fellowship Proposal -->
+        <li class="research-pub-item writing-entry" id="met-fellowship-proposal-pub" data-category="research essay">
+          <p class="research-citation">
+            <strong>Thendral Prabu</strong>. (2026).
+            <a href="#met-fellowship-proposal" class="paper-link-title">“Encoding Gender Variance in Museum Information
+              Systems: A Critical HCI and Speculative Design Analysis of the Met’s South Asia Collection.”</a>
+            <span class="venue-title">Fellowship Research Proposal · The Metropolitan Museum of Art &amp; DePaul
+              University</span>.
+          </p>
+          <p class="writing-abstract" style="margin-top: 0.5rem;">
+            Investigating how museum classification architectures encode binary Western assumptions about gender in
+            collection metadata, labels, and physical gallery spaces. Proposes an alternative, culturally grounded
+            information system informed by critical classification studies and speculative design.
+          </p>
+          <div class="writing-tags">
+            <span class="sub-tag">Critical Classification</span>
+            <span class="sub-tag">Museum Informatics</span>
+            <span class="sub-tag">Trans Studies</span>
+            <span class="sub-tag">South Asian Art</span>
+            <span class="sub-tag">Speculative Design</span>
           </div>
+          <div class="research-pub-actions">
+            <a href="#met-fellowship-proposal" class="paper-link">Read Full Proposal →</a>
+            <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-met"
+              aria-expanded="false">BibTeX</button>
+          </div>
+        </li>
 
-          <p>
-            Empathy "upholds the workings of colonialism and oppression," furthered by institutional policies upheld by
-            universities and corporations, bodies traditionally understood to prop up wealthy, able-bodied men over
-            marginalized populations (Bennett and Rosner, 2019). In universities specifically, neurodiverse students
-            bear the weight of "access labor—the practices of negotiating and seeking equitable access to organizational
-            services, technologies, and resources"—limited further by issues of siloed knowledge, limitations of
-            assistive technology, and social barriers; expert knowledge on how to cater to students with disabilities
-            remains within the disability services department and is not disseminated to other university professionals,
-            and students with invisible disabilities or those without formal diagnoses face stigma and dismissal due to
-            the categorization of their differences as "special needs" (Borsotti et al., 2024). The rigidity of these
-            systems and the standardized approach to education forces students to mold to exacting measures, leading
-            students to respond by implementing "micro-interventions" as focused measures to succeed. Student-designed
-            interventions highlight how organizational policy has failed them, demonstrating how technology serves as a
-            crucial tool to level the playing field when traditional learning systems are inadequate.
+        <!-- Research Item 1: Transmasc Sex Ed -->
+        <li class="research-pub-item writing-entry" id="transmasc-sex-ed" data-category="research">
+          <p class="research-citation">
+            Jacob Boss, Mel Monier, <strong>Thendral Prabu</strong>, and Patrick Shih (Advisor). (2025).
+            <a href="index.html#projects" class="paper-link-title">“Toward the Design of a Transmasc Sex Ed Tool.”</a>
+            <span class="venue-title">Research Manuscript in preparation · DePaul University &amp; Indiana University
+              Bloomington</span>.
           </p>
-          <p>
-            The same issues resurface later in the workspace, particularly in open-plan offices. The open office
-            presents a cheap solution to supporting collaboration and efficiency, serving only the corporate bottom
-            line. The bodily response to acute white noise—a byproduct of the lack of privacy in office settings—serves
-            to decrease motivation and increase perceived stress (Evans and Johnson, 2000). People living with chronic
-            illnesses—migraines, fibromyalgia, Lyme disease—are especially sensitive to noise-related stressors and
-            prone to flareups from prolonged exposure, giving way to the illusion that people with chronic conditions
-            are liabilities in the workplace, forcing them to either conceal symptoms or disclose them at the risk of
-            appearing incompetent. Ganesh and Lazar (2021) emphasize the need for a flexible workplace that allows for
-            rest over mere tool-based accommodations, as fostering a rest-positive space encourages all people
-            regardless of disability status to maximize their potential away from the punishing capitalist expectation
-            of continuous output over wellness.
+          <p class="writing-abstract" style="margin-top: 0.5rem;">
+            This project builds on survey findings from 52 transmasculine participants about how they seek sexual
+            education. Participants reported low trust in school curricula and medical practitioners and relied on
+            peers, romantic partners, and online media instead. Building on these findings, this follow-up study
+            conducts an Asynchronous Remote Community (ARC) with 20 transmasculine participants through Microsoft Teams
+            to explore their experiences, perspectives, and design preferences for a sex education tool that combines
+            educational rigor with community perspectives.
           </p>
+          <div class="writing-tags">
+            <span class="sub-tag">Participatory Design</span>
+            <span class="sub-tag">Trans Informatics</span>
+            <span class="sub-tag">LGBTQ+ Health</span>
+            <span class="sub-tag">Qualitative HCI</span>
+          </div>
+          <div class="research-pub-actions">
+            <a href="index.html#projects" class="paper-link">Project Details →</a>
+            <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-1"
+              aria-expanded="false">BibTeX</button>
+          </div>
+          <div class="bibtex-panel" id="bibtex-page-1">
+            <button type="button" class="btn-copy-citation">Copy</button>
+            <pre class="bibtex-code">@article{boss2025transmasc,
+  title   = {Toward the Design of a Transmasc Sex Ed Tool},
+  author  = {Boss, Jacob and Monier, Mel and Prabu, Thendral and Shih, Patrick},
+  year    = {2025}
+}</pre>
+          </div>
+        </li>
 
-          <h4>Spatial Design and Productivity</h4>
-          <p>
-            Shared spaces of work and education hold the clearest examples of how the social dichotomy of able and
-            disabled is perpetuated in architectural design. The modern office prioritizes harsh, colorless rows that
-            allow for managerial oversight, aesthetic minimalism, and corporate efficiency at the cost of human comfort
-            and health. Corporate policy demands unmoving attention from the human brain for eight hours—despite
-            research indicating capacity for only three to five hours of deep focus—and a body that demands movement at
-            least every thirty minutes to avoid sedentary-related illnesses.
+        <!-- Research Item 2: BCI Art Therapy -->
+        <li class="research-pub-item writing-entry" id="bci-art-therapy" data-category="research">
+          <p class="research-citation">
+            <strong>Thendral Prabu</strong>, Muzammil Shaikh, and Leanne Wagner. (2025).
+            <a href="bci-art.html" class="paper-link-title">“Participatory BCI for Creative Expression: Calibrating
+              Motor Imagery Thresholds.”</a>
+            <span class="venue-title">Research Note · PUSH Studio, DePaul University</span>.
           </p>
-          <p>
-            Reconceptualizing rest as a crucial part of the day decenters the able-bodied narrative in organizational
-            policy and supports people with chronic illnesses who require low-stimulus restorative spaces,
-            destigmatizing fatigue by providing equal access to counteract unpredictable flareups. Reducing artificial
-            scents, increasing access to natural light, controlling acoustic pollution, and building designated quiet
-            zones in workspaces not only benefits those with chronic illnesses, but also people with cognitive
-            differences such as autism and ADHD, ensuring spatial design supports natural variability rather than
-            punishing difference (Dobstaff, 2024). Building places of reprieve in spatial design offsets the social
-            burden placed on people with disabilities, avoiding the constant justification many face simply to fulfill
-            basic physiological needs.
+          <p class="writing-abstract" style="margin-top: 0.5rem;">
+            Interaction protocols and signal calibration pipelines designed to mitigate cognitive fatigue during EEG
+            motor imagery training for individuals with upper-limb differences controlling an assistive robotic painting
+            arm.
           </p>
+          <div class="writing-tags">
+            <span class="sub-tag">BCI</span>
+            <span class="sub-tag">Assistive Robotics</span>
+            <span class="sub-tag">Accessibility</span>
+          </div>
+          <div class="research-pub-actions">
+            <a href="bci-art.html" class="paper-link">View Project Case Study →</a>
+            <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-2"
+              aria-expanded="false">BibTeX</button>
+          </div>
+          <div class="bibtex-panel" id="bibtex-page-2">
+            <button type="button" class="btn-copy-citation">Copy</button>
+            <pre class="bibtex-code">@article{prabu2025bci,
+  title   = {Participatory BCI for Creative Expression},
+  author  = {Prabu, Thendral and Shaikh, Muzammil and Wagner, Leanne},
+  year    = {2025}
+}</pre>
+          </div>
+        </li>
 
-          <h4>Conclusion: Implications of Design as a Driving Force for Disability in HCI</h4>
-          <p>
-            By acknowledging the social and environmental factors that constitute disability, designers can dismantle
-            reductive understandings that bleed into misguided attempts at empathy. Chronic illness and mental
-            differences become disability when repeatedly ignored by design through technology, methodology, and policy
-            that determine the narrow abstraction of a "normal" human.
+        <!-- Research Item 3: VR Haptics Thesis -->
+        <li class="research-pub-item writing-entry" id="vr-haptics-thesis" data-category="thesis">
+          <p class="research-citation">
+            <strong>Thendral Prabu</strong> and Sharif Mohammad Shahnewaz Ferdous. (2022).
+            <a href="vr-navigation.html" class="paper-link-title">“Non-Visual Spatial Memory Formation in Virtual
+              Reality.”</a>
+            <span class="venue-title">Undergraduate Honors Thesis · The College of New Jersey</span>.
           </p>
-          <p>
-            Abolishing the ill-fated persona that drives universal design shapes an equitable design ecosystem in which
-            cognitive and bodily function do not dictate prerequisite user status, reducing harm perpetuated by
-            inadequate datasets and deficit-based views of disability. Disability arises when systems fail to meet
-            people where they are (Rioux and Daly, 2010). As designers, the goal is to eliminate disability by embracing
-            co-design, the first step in abolishing the rigid systems that determine the "other." Janicki et al. (2024)
-            observed the parallel between chronic illness and plant life in their machine-defying entropy, captured only
-            by rich, human-first research that HCI promises. Our goal is to shift away from the universal design
-            singularity and dismantle the narrative of the average person to better serve the individual, breaking away
-            from the rigid systems that yield disability.
+          <p class="writing-abstract" style="margin-top: 0.5rem;">
+            Developing an accessible VR orientation simulator with Arduino-driven vibrotactile distance feedback to help
+            users with visual impairments form cognitive maps of architectural spaces.
           </p>
-
-          <h4>References</h4>
-          <ol class="essay-references">
-            <li>Amelia Abreu. 2018. Why I won't "try on" disability to build empathy in the design process (and you
-              should think twice about it). <em>Prototypr</em>.</li>
-            <li>Cynthia L. Bennett and Daniela K. Rosner. 2019. The Promise of Empathy: Design, Disability, and Knowing
-              the "Other". In <em>Proc. CHI '19</em>, Paper 298, 1–13.</li>
-            <li>M. Dobstaff. 2024. Creating inclusive spaces by designing for neurodiversity. <em>Gensler</em>.</li>
-            <li>G. W. Evans and D. Johnson. 2000. Stress and open-office noise. <em>Journal of Applied Psychology</em>,
-              85(5), 779–783.</li>
-            <li>M. M. Fässberg, G. Cheung, S. S. Canetto, et al. 2015. A systematic review of physical illness,
-              functional disability, and suicidal behaviour among older adults. <em>Aging &amp; Mental Health</em>,
-              20(2), 166–194.</li>
-            <li>Kausalya Ganesh and Amanda Lazar. 2021. The Work of Workplace Disclosure: Invisible Chronic Conditions
-              and Opportunities for Design. <em>Proc. ACM Hum.-Comput. Interact. (CSCW1)</em>, Article 73.</li>
-            <li>M. Rioux and T. Daly. 2010. Constructing disability and illness. In <em>Staying Alive: Critical
-                Perspectives on Health, Illness, and Health Care</em>, 347–370.</li>
-            <li>Sylvia Janicki, Julio de Pereda Banda, Lisette A Romero, et al. 2025. Designing for Rest: Rethinking
-              Access for / from Chronic Illness. In <em>Proc. CHI EA '25</em>, Article 626.</li>
-            <li>Sylvia Janicki, Matt Ziegler, and Jennifer Mankoff. 2021. Navigating Illness, Finding Place: Enhancing
-              the Experience of Place for People Living with Chronic Illness. In <em>Proc. COMPASS '21</em>, 173–187.
-            </li>
-            <li>Sylvia Janicki, Nassim Parvin, and Noura Howell. 2024. Crip Reflections on Designing with Plants:
-              Intersecting Disability Theory, Chronic Illness, and More-than-Human Design. In <em>Proc. DIS '24</em>,
-              1044–1058.</li>
-            <li>Valeria Borsotti, Andrew Begel, and Pernille Bjørn. 2024. Neurodiversity and the Accessible University:
-              Exploring Organizational Barriers, Access Labor and Opportunities for Change. <em>Proc. ACM Hum.-Comput.
-                Interact. (CSCW1)</em>, Article 172.</li>
-          </ol>
-        </div>
-      </article>
-
-      <!-- ITEM 4: VR HAPTIC NAVIGATION THESIS -->
-      <article class="writing-entry" id="vr-haptics-thesis" data-category="research">
-        <div class="writing-meta">
-          <span class="writing-badge badge-research">Thesis</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-venue">The College of New Jersey</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-year">2022</span>
-        </div>
-
-        <h2 class="writing-title">
-          <a href="#vr-haptics-thesis">Non-Visual Spatial Memory Formation in Virtual Reality</a>
-        </h2>
-
-        <p class="writing-authors">
-          <strong>Thendral Prabu</strong>, Sharif Mohammad Shahnewaz Ferdous
-        </p>
-
-        <p class="writing-abstract">
-          Developing an accessible VR orientation simulator with Arduino-driven vibrotactile distance feedback to help
-          users with visual impairments form cognitive maps of architectural spaces.
-        </p>
-
-        <div class="writing-tags">
-          <span class="sub-tag">Virtual Reality</span>
-          <span class="sub-tag">Haptics</span>
-          <span class="sub-tag">Accessibility</span>
-        </div>
-
-        <div class="writing-actions">
-          <a href="vr-navigation.html" class="paper-link">View Project →</a>
-          <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-4"
-            aria-expanded="false">BibTeX</button>
-        </div>
-
-        <div class="bibtex-panel" id="bibtex-page-4">
-          <button type="button" class="btn-copy-citation">Copy</button>
-          <pre class="bibtex-code">@thesis{prabu2022vr,
+          <div class="writing-tags">
+            <span class="sub-tag">Virtual Reality</span>
+            <span class="sub-tag">Haptics</span>
+            <span class="sub-tag">Accessibility</span>
+          </div>
+          <div class="research-pub-actions">
+            <a href="vr-navigation.html" class="paper-link">View Project Case Study →</a>
+            <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-4"
+              aria-expanded="false">BibTeX</button>
+          </div>
+          <div class="bibtex-panel" id="bibtex-page-4">
+            <button type="button" class="btn-copy-citation">Copy</button>
+            <pre class="bibtex-code">@thesis{prabu2022vr,
   title  = {Non-Visual Spatial Memory Formation in Virtual Reality},
   author = {Prabu, Thendral and Ferdous, Sharif Mohammad Shahnewaz},
   school = {The College of New Jersey},
   year   = {2022}
 }</pre>
-        </div>
-      </article>
+          </div>
+        </li>
 
-      <!-- ITEM 5: PLACEHOLDER FOR NEXT WRITING -->
-      <article class="writing-entry" id="placeholder-paper" data-category="research">
-        <div class="writing-meta">
-          <span class="writing-badge badge-research">Working Paper</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-venue">Upcoming / Venue Name</span>
-          <span class="meta-separator">·</span>
-          <span class="writing-year">2026</span>
-        </div>
-
-        <h2 class="writing-title">
-          <a href="#placeholder-paper">[Paper Title / Upcoming Publication Placeholder]</a>
-        </h2>
-
-        <p class="writing-authors">
-          <strong>Thendral Prabu</strong>, Co-Author Name
-        </p>
-
-        <p class="writing-abstract">
-          Short placeholder abstract describing the topic, research question, methodology, and primary takeaway (1–2
-          sentences).
-        </p>
-
-        <div class="writing-tags">
-          <span class="sub-tag">Topic Tag</span>
-          <span class="sub-tag">HCI</span>
-          <span class="sub-tag">Placeholder</span>
-        </div>
-
-        <div class="writing-actions">
-          <a href="#" class="paper-link">PDF [Coming Soon]</a>
-          <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-5"
-            aria-expanded="false">BibTeX</button>
-        </div>
-
-        <div class="bibtex-panel" id="bibtex-page-5">
-          <button type="button" class="btn-copy-citation">Copy</button>
-          <pre class="bibtex-code">@article{prabu2026upcoming,
+        <!-- Research Item 4: Placeholder Upcoming Paper -->
+        <li class="research-pub-item writing-entry" id="placeholder-paper" data-category="research">
+          <p class="research-citation">
+            <strong>Thendral Prabu</strong> and Co-Author. (2026).
+            <span class="paper-link-title">“[Upcoming Paper / Manuscript Title Placeholder]”</span>.
+            <span class="venue-title">Target Conference / Journal Venue</span>.
+          </p>
+          <p class="writing-abstract" style="margin-top: 0.5rem;">
+            Short abstract placeholder describing topic, methodology, and primary empirical takeaways in accessible
+            spatial interfaces and sensory affordances.
+          </p>
+          <div class="writing-tags">
+            <span class="sub-tag">HCI</span>
+            <span class="sub-tag">Working Paper</span>
+          </div>
+          <div class="research-pub-actions">
+            <a href="#" class="paper-link">PDF [Coming Soon]</a>
+            <button type="button" class="btn-bibtex-toggle" data-target="bibtex-page-5"
+              aria-expanded="false">BibTeX</button>
+          </div>
+          <div class="bibtex-panel" id="bibtex-page-5">
+            <button type="button" class="btn-copy-citation">Copy</button>
+            <pre class="bibtex-code">@article{prabu2026upcoming,
   title  = {[Paper Title Placeholder]},
   author = {Prabu, Thendral and Co-Author},
   year   = {2026}
 }</pre>
-        </div>
-      </article>
+          </div>
+        </li>
 
-    </div>
+      </ul>
+    </section>
 
   </main>
 
