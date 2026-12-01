@@ -21,6 +21,63 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <style>
+    .figure-slider {
+      max-width: 900px;
+      margin: 2rem auto;
+    }
+
+    .figure-slider .slide {
+      margin: 0;
+    }
+
+    .figure-slider .slide[hidden] {
+      display: none;
+    }
+
+    .figure-slider img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .figure-slider figcaption {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .slider-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 1rem;
+      gap: 1rem;
+    }
+
+    .slider-controls button {
+      padding: 0.5rem 1rem;
+      font: inherit;
+      cursor: pointer;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .slider-controls button:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border-accent);
+    }
+
+    .slider-controls button:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 2px;
+    }
+  </style>
 </head>
 
 <body class="page-project-detail">
@@ -145,7 +202,7 @@
 
       <section class="case-section">
         <h2>3. Where We Are Now</h2>
-        <P>
+        <p>
           After training the Emotiv Insight on additional directions, we found it could not reliably recognize four.
           Data from partner labs told us that the Emotiv Epoc, the higher end hardware sold by Emotiv, is similarly
           unreliable, and following this we have begun training MediaPipe models to pair gestural motion with the robot
@@ -153,23 +210,22 @@
           We are now training gesture models that pair hand and face motion with the robot arm, using MediaPipe landmark
           tracking as the base. The open questions are whether gestures can map to consistent drawing directions and
           which ones are comfortable to hold for long.
-        </P>
-        </div>
+        </p>
+
         <section class="figure-slider" aria-roledescription="carousel" aria-label="Training the gesture model">
           <div class="slides">
 
-            <figure class="slide" aria-roledescription="slide" aria-label="1 of 2" hidden>
+            <figure class="slide" aria-roledescription="slide" aria-label="1 of 2">
               <img src="assets/images/mediapipe_gesture.png"
-                alt="Screenshot of the training interface showing gesture labels." width="1280" height="720"
-                loading="lazy">
+                alt="Screenshot of the training interface showing gesture labels." width="1280" height="720">
               <figcaption>Screenshot of the training interface showing gesture labels.
               </figcaption>
             </figure>
 
             <figure class="slide" aria-roledescription="slide" aria-label="2 of 2" hidden>
               <img src="assets/images/mediapipe_training.png" alt="Screenshot of MediaPipe's face landmark training."
-                width="1280" height="720" loading="lazy">
-              <figcaption>Screenshot of MediaPipe's face landmark training
+                width="1280" height="720">
+              <figcaption>Screenshot of MediaPipe's face landmark training.
               </figcaption>
             </figure>
 
@@ -182,60 +238,15 @@
           </div>
         </section>
 
-        <style>
-          .figure-slider {
-            max-width: 900px;
-            margin: 2rem auto;
-          }
-
-          .figure-slider .slide {
-            margin: 0;
-          }
-
-          .figure-slider .slide[hidden] {
-            display: none;
-          }
-
-          .figure-slider img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 8px;
-          }
-
-          .figure-slider figcaption {
-            margin-top: 0.75rem;
-            font-size: 0.95rem;
-            line-height: 1.5;
-          }
-
-          .slider-controls {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-top: 1rem;
-            gap: 1rem;
-          }
-
-          .slider-controls button {
-            padding: 0.5rem 1rem;
-            font: inherit;
-            cursor: pointer;
-          }
-
-          .slider-controls button:focus-visible {
-            outline: 3px solid currentColor;
-            outline-offset: 2px;
-          }
-        </style>
-
         <script>
           (function () {
             const root = document.querySelector('.figure-slider');
+            if (!root) return;
             const slides = Array.from(root.querySelectorAll('.slide'));
             const count = root.querySelector('.slide-count');
             const prev = root.querySelector('.prev');
             const next = root.querySelector('.next');
+            if (!slides.length || !count || !prev || !next) return;
             let index = 0;
 
             function show(i) {
@@ -251,21 +262,21 @@
               if (e.key === 'ArrowLeft') show(index - 1);
               if (e.key === 'ArrowRight') show(index + 1);
             });
+
+            show(0);
           })();
         </script>
-
-        </div>
       </section>
 
       <section class="case-section">
         <h2>4. References</h2>
-        <P>
-          McClinton, W., Caprio, D., Laesker, D., Pinto, B., Garcia, S., & Andujar, M. (2019, May). P300-Based 3D
+        <p>
+          McClinton, W., Caprio, D., Laesker, D., Pinto, B., Garcia, S., &amp; Andujar, M. (2019, May). P300-Based 3D
           brain
           painting in virtual reality. In Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing
           Systems (pp. 1-6).
           http://dl.acm.org/doi/10.1145/3290607.3312968 <br><br>
-          Münßinger, J. I., Halder, S., Kleih, S. C., Furdea, A., Raco, V., Hösle, A., & Kübler, A. (2010). Brain
+          Münßinger, J. I., Halder, S., Kleih, S. C., Furdea, A., Raco, V., Hösle, A., &amp; Kübler, A. (2010). Brain
           Painting: First Evaluation of a New Brain–Computer Interface Application with ALS-Patients and Healthy
           Volunteers. Frontiers in Neuroscience, 4. https://doi.org/10.3389/fnins.2010.00182 <br><br>
           S. -P. Seo, M. -H. Lee, J. Williamson and S. -W. Lee, "Changes in Fatigue and EEG Amplitude during a
@@ -273,11 +284,7 @@
           Use of Brain-Computer Interface," 2019 7th International Winter Conference on Brain-Computer Interface
           (BCI),
           Gangwon, Korea (South), 2019, pp. 1-3, doi: 10.1109/IWW-BCI.2019.8737306.<br><br>
-
-
-        </P>
-        </div>
-        </div>
+        </p>
       </section>
 
     </article>
